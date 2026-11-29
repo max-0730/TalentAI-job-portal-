@@ -1,0 +1,6 @@
+{
+  "name": "TalentAI - AI Job Portal",
+  "description": "Professional AI-powered job portal featuring intelligent job search, resume analyzer, personalized job recommendations, cover letter generator, interview preparation, and job application tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
